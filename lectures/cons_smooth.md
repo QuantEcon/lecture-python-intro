@@ -277,7 +277,7 @@ def compute_optimal(model, a0, y_seq):
     h0 = model.β_seq @ y_seq     # since β = 1/R
 
     # c0
-    c0 = (1 - 1/R) / (1 - (1/R)**(T+1)) * (a0 + h0)
+    c0 = (a0 + h0) / np.sum(model.β_seq)
     c_seq = c0*np.ones(T+1)
 
     # verify
