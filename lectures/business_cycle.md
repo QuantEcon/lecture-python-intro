@@ -317,8 +317,8 @@ plt.show()
 Notice that Argentina has experienced far more volatile cycles than
 the economies examined above.
 
-At the same time, Argentina's growth rate did not fall during the two developed
-economy recessions in the 1970s and 1990s.
+At the same time, Argentina's growth rate fell during the 1973–1975 recession but rose during the
+1990–1992 recession.
 
 
 ## Unemployment
@@ -748,16 +748,16 @@ cautious and borrowers become more hesitant to take on additional debt.
 This is due to factors such as a decrease in overall economic
 activity and gloomy expectations for the future.
 
-One example is domestic credit to the private sector by banks in the UK.
+One example is domestic credit to the private sector in the UK.
 
 The following graph shows the domestic credit to the private sector as a
-percentage of GDP by banks from 1970 to the present in the UK.
+percentage of GDP in the UK, starting in 1960.
 
 ```{code-cell} ipython3
 ---
 mystnb:
   figure:
-    caption: "Domestic credit to private sector by banks (% of GDP)"
+    caption: "Domestic credit to private sector (% of GDP)"
     name: dcpc
 tags: [hide-input]
 ---
